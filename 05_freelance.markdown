@@ -3,7 +3,7 @@ layout: page
 title: Can I help?
 permalink: /freelance/
 ---
-![A screenshot from Vikings: Valhalla 3x03, dir. Hannah Quinn.](/assets/freelance.png)
+![A screenshot from Vikings: Valhalla 3x03, dir. Hannah Quinn.](/assets/images/freelance.png)
 
 Alongside my academic work, I’ve done freelance work for a number of years now, with experience working with both individuals and larger organisations. I find the process of working with collaborators incredibly rewarding, and take pride in working together to identify what I can bring to any project.
 
